@@ -55,7 +55,7 @@ Created by **Miketronic**. `MT OPF` identifies the Miketronic ODIS Project Finde
 
 ---
 
-## Espanol
+## Español
 
 **Referencia offline de proyectos para ODIS Engineering (ODIS-E).**
 
