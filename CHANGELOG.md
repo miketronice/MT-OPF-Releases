@@ -1,5 +1,13 @@
 # Changelog
 
+## [v2.1.3](https://github.com/miketronice/MT-OPF-Releases/releases/tag/v2.1.3) - 2026-12-12
+
+- Expanded Finder to 413 searchable projects with 18 additions from ODIS 25 and the Amarok search alias `VWN81X`.
+- Added German, Portuguese, French, Polish and Italian. Integrated Tools uses Finder's selected language.
+- Integrated ODIS Service and Engineering database detection, folder comparison and comparison against Finder's catalogue.
+- Added selective copying of missing or newer projects with progress, pause and resume, and a change log.
+- Obfuscated the Finder executable and encrypted the interface, catalogue and embedded Tools module.
+
 ## [v2.1.0] - 2026-12-07
 
 ### Protected Windows build
